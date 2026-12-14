@@ -35,7 +35,7 @@
     <properties>
         <zstd-jni-version>1.5.7-16</zstd-jni-version>
         <vertx-community-version>4.5.36</vertx-community-version>
-        <threetenbp-version>1.7.3</threetenbp-version>
+        <threetenbp-version>1.7.5.redhat-00001</threetenbp-version>
         <neethi-version>3.2.4</neethi-version>
         <azure-core-http-netty-version>1.16.5</azure-core-http-netty-version>
         <maven.build.timestamp.format>yyyy-MM-dd</maven.build.timestamp.format>
